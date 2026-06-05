@@ -1,0 +1,61 @@
+# Quartus Prime build artifacts
+db/
+incremental_db/
+output_files/
+.qsys_edit/
+simulation/
+greybox_tmp/
+hps_isw_handoff/
+
+# Quartus generated files
+*.rpt
+*.done
+*.pin
+*.jdi
+*.sld
+*.smsg
+*.summary
+c5_pin_model_dump.txt
+
+# Platform Designer generated
+*_qsys/
+*.sopcinfo
+*.ipregen.rpt
+
+# Intel HLS build output
+*.prj/
+
+# Compiled bitstreams (too large for Git)
+*.sof
+*.pof
+*.rbf
+*.svf
+
+# Backup files
+*.bak
+*.qws
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+._*
+
+# Visual Studio
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+Debug/
+Release/
+x64/
+ipch/
+
+# Editor temp files
+*~
+*.swp
+*.swo
